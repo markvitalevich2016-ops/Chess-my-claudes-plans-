@@ -1,0 +1,14 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.chess",
+	"name": "Chess",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Chess for two players on one device. Open it with the Chess button in the main menu."
+}
