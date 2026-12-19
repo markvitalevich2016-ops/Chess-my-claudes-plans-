@@ -27,6 +27,7 @@ jobs:
         with:
           combine: true
           target: ${{ matrix.config.target }}
+          android-ndk-version: "28.2.13676358"
 
   package:
     name: Package builds
