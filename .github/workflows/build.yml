@@ -12,12 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          - name: Android64
-            os: ubuntu-latest
-            target: Android64
-          - name: Android32
-            os: ubuntu-latest
-            target: Android32
+          - name: Win64
+            os: windows-latest
+            target: Win64
     name: ${{ matrix.config.name }}
     runs-on: ${{ matrix.config.os }}
     steps:
@@ -27,7 +24,6 @@ jobs:
         with:
           combine: true
           target: ${{ matrix.config.target }}
-          android-ndk-version: "26.3.11579264"
 
   package:
     name: Package builds
