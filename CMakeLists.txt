@@ -3,7 +3,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64")
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
-add_compile_definitions(FMT_CPLUSPLUS=201703L)
+add_compile_options(-U__cpp_lib_is_constant_evaluated)
 
 project(ChessMod VERSION 1.0.0)
 
